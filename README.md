@@ -1,3 +1,11 @@
+> ⚠️ **Archived POC Fork — Active development moved to [JobFoundry](https://github.com/Covai-Labs/JobFoundry)**
+>
+> This fork was used to prototype `resume-ops` integration (see branch `feat/resume-ops-integration`; `main` tracks upstream).
+> That work is now part of **[Covai-Labs/JobFoundry](https://github.com/Covai-Labs/JobFoundry)** ([jobfoundry.covai.org](https://jobfoundry.covai.org/)).
+> For upstream JobOps, visit [DaKheera47/job-ops](https://github.com/DaKheera47/job-ops).
+
+---
+
 <div align="center">
 
 # Job<span>Ops</span>
